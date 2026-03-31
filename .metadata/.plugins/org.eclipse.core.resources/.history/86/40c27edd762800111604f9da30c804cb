@@ -1,0 +1,14 @@
+package String;
+
+public class LowerUpperCase {
+
+	public static void main(String [] args) {
+		String s="Raghav garg IS 24 YEAR OLD";
+		
+//		System.out.println(s.toLowerCase());
+        s.toLowerCase();
+		System.out.println(s);
+		System.out.println(s.toUpperCase());
+
+        }
+}

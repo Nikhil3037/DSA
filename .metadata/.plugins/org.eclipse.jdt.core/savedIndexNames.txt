@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+C:\pwDSA\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+2972669284.index
+1372146305.index
+2178751970.index

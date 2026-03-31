@@ -1,0 +1,15 @@
+package String;
+
+public class BuiltinStringMethods {
+
+	public static void main(String [] args) {
+		
+		String s="Nikhil Shinde";
+		System.out.println(s.charAt(4));
+		System.out.println(s.charAt(7));
+
+		
+		int n=s.length();
+		System.out.println(n);
+	}
+}
